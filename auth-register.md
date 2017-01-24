@@ -33,7 +33,7 @@ RESPONSE
     }
         
 
-### FAIL 409 : - CONFLICT
+### FAIL : 409 - CONFLICT
     {
       "code": "E_VALIDATION",
       "invalidAttributes": {
