@@ -4,3 +4,6 @@ Afin de contribuer au wiki merci de vous appuyer sur [ce template](contribute-to
 ## UTILISATEUR
 - POST - /auth/signup - Permet de s'enregistrer via mail - [Lire](auth-register)
 - POST - /auth/sigin - Permet de s'authentifier - [Lire](auth-signin)
+- GET - /user - Permet de recuperer la liste complète des utilisateurs - [Lire](get-user)
+- DELETE - /user/`:id` - Permet de supprimer un utilisateur - [Lire](delete-user)
+- PUT - /user - Permet de mettre à jour les information d'un utilisateur - [Lire](update-user)
