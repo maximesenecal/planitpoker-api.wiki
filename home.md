@@ -8,3 +8,6 @@ Afin de contribuer au wiki merci de vous appuyer sur [ce template](contribute-to
 - GET - /user/`:id` - Permet de recuperer la liste complète des utilisateurs - [Lire](get-user-id)
 - DELETE - /user/`:id` - Permet de supprimer un utilisateur - [Lire](delete-user)
 - PUT - /user - Permet de mettre à jour les information d'un utilisateur - [Lire](update-user)
+
+## PROJET
+- GET - /api/user/:id/projects - Permet de lister les utilisateurs d'un projet - [Lire](get-users-from-a-project)
