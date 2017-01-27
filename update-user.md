@@ -1,6 +1,6 @@
-TITRE
+UPDATE USER
 ===
-*DESCRIPTION*
+*Met à jour les données du profile de l'utilisateur connecté*
 
 REQUEST
 ---
