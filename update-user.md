@@ -20,10 +20,17 @@ REQUEST
 
 RESPONSE
 ---
-### SUCCESS : CODE_RETOUR - DESCRIPTION
+### SUCCESS : 200 - OK
 
-      BODY DE RETOUR
-
-### FAIL : CODE_RETOUR - DESCRIPTION
-
-    BODY DE RETOUR
+  {
+       "projects": [],
+       "username": "newUsername",
+       "email": "newmail@mailtest.com,
+       "createdAt": "2017-01-26T16:34:49.020Z",
+       "updatedAt": "2017-01-27T10:27:26.635Z",
+       "id": "588a2529b3e277a96550c9d5"
+  }
+   
+### FAIL : 401 - Unauthorized
+      
+    Unauthorized
