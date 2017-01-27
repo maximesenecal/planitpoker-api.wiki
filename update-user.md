@@ -12,8 +12,8 @@ REQUEST
     Postman-Token: a57dcea5-3ac1-6faf-6cee-73bc54977ab5
 
     {
-    	"actualPassword":"test5000",
-    	"password":"new_password_1$",
+    	"actualPassword":"actualPassword1$!",
+    	"password":"new_Password_1$",
     	"username":"newUsername",
     	"email":"newmail@mailtest.fr"
     }
