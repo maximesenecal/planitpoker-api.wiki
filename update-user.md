@@ -1,4 +1,4 @@
-UPDATE USER
+User
 ===
 *Met à jour les données du profile de l'utilisateur connecté*
 
