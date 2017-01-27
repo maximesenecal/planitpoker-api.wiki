@@ -4,6 +4,9 @@ User
 
 REQUEST
 ---
+Ne pas oublier d'inclure le token JWT
+`Authorization` `JWT jwt_user_token`
+
     GET /user HTTP/1.1
     Host: localhost:1337
     Content-Type: application/json
