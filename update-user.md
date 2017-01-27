@@ -32,5 +32,9 @@ RESPONSE
     }
    
 ### FAIL : 401 - Unauthorized
-      
-    Unauthorized
+
+    {
+      "code": "E_UNAUTHORIZED",
+      "message": "Invalid password",
+      "data": {}
+    }
