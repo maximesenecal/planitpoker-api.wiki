@@ -10,4 +10,4 @@ Afin de contribuer au wiki merci de vous appuyer sur [ce template](contribute-to
 - PUT - /user/`:id` - Permet de mettre à jour les information d'un utilisateur - [Lire](update-user)
 
 ## PROJET
-- GET - /api/project/:id/users - Permet de lister les utilisateurs d'un projet - [Lire](get-users-from-a-project)
+- GET - /api/project/`:id`/users - Permet de lister les utilisateurs d'un projet - [Lire](get-users-from-a-project)
