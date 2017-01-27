@@ -1,6 +1,3 @@
-TITRE
-===
-*DESCRIPTION*
 
 PUT /user/588a2529b3e277a96550c9d5 HTTP/1.1
 Host: localhost:1337
@@ -15,17 +12,3 @@ Postman-Token: a57dcea5-3ac1-6faf-6cee-73bc54977ab5
 	"username":"newUsername",
 	"email":"newmail@mailtest.fr"
 }
----
-    VERBE_HTTP URL HTTP/1.1
-    HEADER
-     
-    BODY
-RESPONSE
----
-### SUCCESS : CODE_RETOUR - DESCRIPTION
-
-      BODY DE RETOUR
-
-### FAIL : CODE_RETOUR - DESCRIPTION
-
-    BODY DE RETOUR
