@@ -1,6 +1,31 @@
+TITRE
+===
+*DESCRIPTION*
+
+PUT /user/588a2529b3e277a96550c9d5 HTTP/1.1
+Host: localhost:1337
+Content-Type: application/json
+Authorization: JWT eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7InVzZXJuYW1lIjoibWlrZTIiLCJlbWFpbCI6Im1pa2UyQGdtYWlsLmNvbSIsImNyZWF0ZWRBdCI6IjIwMTctMDEtMjZUMTY6MzQ6NDkuMDIwWiIsInVwZGF0ZWRBdCI6IjIwMTctMDEtMjZUMTY6MzQ6NDkuMDIwWiIsImlkIjoiNTg4YTI1MjliM2UyNzdhOTY1NTBjOWQ1In0sImlhdCI6MTQ4NTUwOTA3MywiZXhwIjoxNDg1NTk1NDczLCJhdWQiOiJwbGFuaXRwb2tlci5jb20iLCJpc3MiOiJwbGFuaXRwb2tlci5jb20ifQ.CVPX7NwP0D8-I03G0DSActt0G8htUmvxhrZ16kWO7E6_vwJD_mMUI1bPy4oWDCCXROGac9Weh4aWKk2oC6n56w
+Cache-Control: no-cache
+Postman-Token: a57dcea5-3ac1-6faf-6cee-73bc54977ab5
+
 {
-    "actualPassword":"actualPassword", //Required to update
-    "username":"newUsername",
-    "password":"newPassword",
-    "email":"newEmail@mail.fr"
+	"actualPassword":"test5000",
+	"password":"new_password_1$",
+	"username":"newUsername",
+	"email":"newmail@mailtest.fr"
 }
+---
+    VERBE_HTTP URL HTTP/1.1
+    HEADER
+     
+    BODY
+RESPONSE
+---
+### SUCCESS : CODE_RETOUR - DESCRIPTION
+
+      BODY DE RETOUR
+
+### FAIL : CODE_RETOUR - DESCRIPTION
+
+    BODY DE RETOUR
